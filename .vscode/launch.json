@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Main with input-1",
+            "request": "launch",
+            "mainClass": "cn.edu.nju.cs.Main",
+            "args": "testcases/Public/input-1.mj"
+        },
+        {
+            "type": "java",
+            "name": "Run Main with input-2",
+            "request": "launch",
+            "mainClass": "cn.edu.nju.cs.Main",
+            "args": "testcases/Public/input-2.mj"
+        }
+    ]
+}

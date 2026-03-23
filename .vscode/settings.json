@@ -1,0 +1,6 @@
+{
+    // 指定 Java 语言服务器 (Language Server) 使用的 Java 路径
+    "java.jdt.ls.java.home": "D:\\java",
+    // 当 pom.xml 发生变化时，自动更新 Java 项目的构建配置
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
